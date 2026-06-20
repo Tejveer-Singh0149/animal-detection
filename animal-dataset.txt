@@ -1,0 +1,6 @@
+import kagglehub
+
+# Download latest version
+path = kagglehub.dataset_download("tejveer4973/animal-datasets")
+
+print("Path to dataset files:", path)
